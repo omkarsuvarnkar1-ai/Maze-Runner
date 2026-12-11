@@ -1,0 +1,6 @@
+{
+  "name": "Maze Dash 3D - Arcade Maze Runner",
+  "description": "Joyful 3D maze runner arcade game featuring procedural DFS mazes, BFS shortest path hints, and A* monster chase algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
